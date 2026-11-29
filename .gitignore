@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# assignment pdf
+/WAF-II-EL-4.pdf
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
